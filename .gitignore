@@ -1,0 +1,47 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Secrets / local environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# TypeScript / Node
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Go
+*.exe
+*.test
+*.out
+go.work
+go.work.sum
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
