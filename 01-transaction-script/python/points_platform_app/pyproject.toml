@@ -1,0 +1,19 @@
+[project]
+name = "points-platform-app"
+version = "0.1.0"
+description = "Points platform demo app"
+readme = "README.md"
+authors = [
+    { name = "Lukasz Nowakiewicz" }
+]
+requires-python = ">=3.12.11"
+dependencies = [
+    "fastapi[standard]>=0.168.4",
+]
+
+# This is an app to run, not a package to install.
+[tool.uv]
+package = false
+
+[tool.fastapi]
+entrypoint = "src.main:app"
